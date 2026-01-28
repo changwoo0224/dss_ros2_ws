@@ -1,0 +1,40 @@
+# Build and install
+build/
+install/
+devel/
+log/
+
+# ROS bag files (too large)
+*.db3
+rosbag/
+*.bag
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+*.egg-info/
+dist/
+build/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+*.Zone.Identifier
+
+# CMake
+CMakeCache.txt
+CMakeFiles/
+cmake_install.cmake
+
+# Node modules (if any)
+node_modules/
